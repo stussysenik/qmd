@@ -1,3 +1,7 @@
+> **Fork** — [![Last Commit](https://img.shields.io/github/last-commit/stussysenik/qmd?style=flat-square)]()
+
+---
+
 # QMD - Quick Markdown Search
 
 An on-device search engine for everything you need to remember. Index your markdown notes, meeting transcripts, documentation, and knowledge bases. Search with keywords or natural language. Ideal for your agentic flows.
